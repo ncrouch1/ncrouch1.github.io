@@ -23,5 +23,12 @@ group :jekyll_plugins do
   # gem "jekyll-archives"
   gem "jekyll-feed"
   gem 'jekyll-sitemap'
-  gem 'hawkins'
 end
+
+# Former standard-library gems no longer bundled with Ruby 3.x/4.x
+gem "csv"
+gem "webrick"
+gem "base64"
+gem "bigdecimal"
+gem "logger"
+gem "ostruct"
