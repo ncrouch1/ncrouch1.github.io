@@ -10,7 +10,7 @@ locale: en-US
 title: Noah Crouch
 title_separator: '-'
 name: Noah Crouch
-description: Noah Crouch personal website
+description: Noah Crouch is an embedded systems engineer working on AI/ML platforms, with an ECE degree from the University of Washington and an MS in Computer Science in progress at Seattle University.
 url: https://noahcrou.ch # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl: '' # the subpath of your site, e.g. "/blog"
 repository: ncrouch1/ncrouch1.github.io
@@ -76,10 +76,11 @@ og_image: null
 
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type: null # Person or Organization (defaults to Person)
+  type: Person # Person or Organization (defaults to Person)
   name: null # If the user or organization name differs from the site's name
-  links: null
-    # An array of links to social media profiles
+  links: # An array of links to social media profiles
+    - https://github.com/ncrouch1
+    - https://www.linkedin.com/in/noah-crouch
 
 
     # Analytics
