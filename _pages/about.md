@@ -2,6 +2,8 @@
 permalink: /
 title: "About Me"
 excerpt: "About me"
+seo_title: "Noah Crouch - Embedded Systems and AI/ML Platform Engineer"
+description: "Noah Crouch is an embedded systems engineer working on AI/ML platforms, with an ECE degree from the University of Washington and an MS in Computer Science in progress at Seattle University."
 author_profile: true
 redirect_from: 
   - /about/
