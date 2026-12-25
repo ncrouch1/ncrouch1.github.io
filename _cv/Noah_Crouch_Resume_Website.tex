@@ -1,0 +1,76 @@
+% Build from the repo root: tectonic _cv/Noah_Crouch_Resume_Website.tex -o files
+\documentclass[letterpaper,10pt]{article}
+\usepackage[hmargin=0.5in,vmargin=0.4in]{geometry}
+\usepackage{titlesec,enumitem,tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[normalem]{ulem}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\large\scshape\raggedright}{}{0pt}{}[\vspace{-1pt}\titlerule]
+\titlespacing*{\section}{0pt}{4pt}{3pt}
+\setlist[itemize]{nosep,leftmargin=2.3em,topsep=1pt}
+\setlist[itemize,2]{label=$\ast$,leftmargin=2em,topsep=0pt}
+
+\newenvironment{entries}{\begin{list}{}{\leftmargin=0.15in \rightmargin=0pt \topsep=0pt \partopsep=0pt \parsep=0pt \itemsep=4pt}}{\end{list}}
+\newcommand{\entry}[4]{\item
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}}
+\newcommand{\contact}[2]{\href{#1}{\uline{#2}}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries Noah Crouch}\\[2pt]
+  \contact{mailto:bjoonho@outlook.com}{bjoonho@outlook.com} $|$
+  \contact{https://linkedin.com/in/noah-crouch/}{linkedin.com/in/noah-crouch/} $|$
+  \contact{https://github.com/ncrouch1}{github.com/ncrouch1}
+\end{center}
+
+\section{Summary}
+Software engineer working across \textbf{applied AI, machine learning, and backend systems}. At Amazon, built generative-AI and ML pipelines for personalized recommendations, including a launch that drove \textbf{+\$128M in yearly profit}. At DigitalOcean, builds \textbf{LLM agents and MCP servers} on the PostgreSQL specialty team. Works in Python, Go, Java, and SQL, and builds AI-first with \textbf{Claude} and Cursor. Pursuing an M.S. in Computer Science at Seattle University.
+
+\section{Experience}
+\begin{entries}
+\entry{DigitalOcean}{Mar. 2026 -- Present}{SWE II, Advanced Databases (PostgreSQL) $\leftarrow$ promoted from SWE I, Managed Databases}{Seattle, WA}
+\begin{itemize}
+  \item Moved to the Advanced Databases \textbf{PostgreSQL} specialty team, building production backend services in \textbf{Go} and SQL.
+  \item Led development of \textbf{AI-powered tooling} that helps customers optimize PostgreSQL queries, improve workload performance, and right-size resource utilization across production clusters.
+  \item Designed and shipped an \textbf{agentic query-optimization system} that analyzes suboptimal queries and generates automated optimization recommendations, gated by configurable performance thresholds.
+  \item Built a support-facing \textbf{MCP server} whose tools let support engineers triage low-complexity defects and automate customer-escalation analysis, plus a local MCP server that accelerated developer testing.
+\end{itemize}
+\entry{Amazon}{Nov. 2024 -- Nov. 2025}{Software Development Engineer, Core Recommendations $\cdot$ Customer360 / Personalization}{Seattle, WA}
+\begin{itemize}
+  \item Experimented with and launched a \textbf{generative AI}-based suppression-day dataset that improved repurchase recommendations across Amazon.com storefronts, \textbf{driving +\$128M in yearly profit}.
+  \item Built and productionized \textbf{end-to-end ML pipelines} for the system: large-scale data processing on \textbf{Apache Spark (EMR)}, feature engineering, \textbf{LLM-driven dataset generation}, model evaluation, A/B experimentation, and production deployment.
+  \item \textbf{Evaluated model outputs} through hands-on manual review of recommendation quality to validate changes before launch and guide iteration.
+  \item Partnered with the Amazon Haul Personalization team to launch a cart-based \textbf{personalized recommendation platform}, and integrated a \textbf{real-time customer-impression data source} into core recommendation logic.
+  \item Launched a new cart recommendation experience that improved candidate-source retrieval by fixing a race condition and using precomputed sources where possible.
+  \item Partnered with the Amazon Deals team on personalized recommendations for deal seekers; refactored a core component's error handling to eliminate \textbf{1.5M+ daily worldwide exceptions}.
+\end{itemize}
+\entry{Husky Coding Project}{Sep. 2022 -- Oct. 2023}{Lead Software Engineer, Configurable Pacman}{Seattle, WA}
+\begin{itemize}
+  \item Led event-driven gameplay, \textbf{adversarial-AI ghost pathfinding}, configuration menus, and core GUI; ran stand-ups and planning docs, and \textbf{mentored teammates} via pair programming and 1:1 code reviews.
+\end{itemize}
+\end{entries}
+
+\section{Technical Skills}
+\begin{entries}
+\item
+\textbf{AI \& LLMs}: LLM agents, agentic workflows, Model Context Protocol (MCP) servers \& tools, LLM-driven data generation\\
+\textbf{Machine Learning}: recommender systems, personalization, feature engineering, model evaluation, A/B experimentation\\
+\textbf{Libraries \& Tools}: PyTorch, TensorFlow, LangChain, LangGraph, LangFuse, Strands Agents SDK, Claude Code, Cursor, Jupyter, Colab\\
+\textbf{Languages}: Python, Go, Java, SQL\\
+\textbf{Data \& Infrastructure}: PostgreSQL, Apache Spark, AWS (EMR), Kubernetes, Spring Boot, Linux, macOS, Windows, Android
+\end{entries}
+
+\section{Education}
+\begin{entries}
+\entry{Seattle University}{Expected Mar. 2027}{Master of Science in Computer Science}{Seattle, WA}
+\entry{University of Washington}{Dec. 2023}{Bachelor of Science in Electrical and Computer Engineering, Embedded Systems Concentration}{Seattle, WA}
+\end{entries}
+
+\end{document}
