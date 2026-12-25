@@ -1,5 +1,4 @@
 ---
-sitemap: false
 layout: archive
 title: "Publications"
 permalink: /publications/
