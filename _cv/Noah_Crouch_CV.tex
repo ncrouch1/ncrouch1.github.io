@@ -1,0 +1,140 @@
+% Build from the repo root: tectonic _cv/Noah_Crouch_CV.tex -o files
+\documentclass[letterpaper,10pt]{article}
+\usepackage[hmargin=0.5in,vmargin=0.4in]{geometry}
+\usepackage{titlesec,enumitem,tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[normalem]{ulem}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\large\scshape\raggedright}{}{0pt}{}[\vspace{-1pt}\titlerule]
+\titlespacing*{\section}{0pt}{4pt}{3pt}
+\setlist[itemize]{nosep,leftmargin=2.3em,topsep=1pt}
+\setlist[itemize,2]{label=$\ast$,leftmargin=2em,topsep=0pt}
+
+\newenvironment{entries}{\begin{list}{}{\leftmargin=0.15in \rightmargin=0pt \topsep=0pt \partopsep=0pt \parsep=0pt \itemsep=4pt}}{\end{list}}
+\newcommand{\entry}[4]{\item
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{\large #1} & \large #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}}
+\newcommand{\contact}[2]{\href{#1}{\uline{#2}}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries Noah Crouch}\\[2pt]
+  \contact{mailto:bjoonho@outlook.com}{bjoonho@outlook.com} $|$
+  \contact{https://linkedin.com/in/noah-crouch/}{linkedin.com/in/noah-crouch/} $|$
+  \contact{https://github.com/ncrouch1}{github.com/ncrouch1}
+\end{center}
+
+\section{Education}
+\begin{entries}
+\entry{Seattle University}{Expected Mar. 2027}{Master of Science in Computer Science}{Seattle, WA}
+\entry{University of Washington}{Dec. 2023}{Bachelor of Science in Electrical and Computer Engineering, Embedded Systems Concentration}{Seattle, WA}
+\begin{itemize}
+  \item \textbf{Dean's List:} Fall 2022, Spring 2023, Fall 2023
+  \item \textbf{Coursework:} CSE 331 Software Design, CSE 333 Systems Programming, CSE 373 Data Structures \& Algorithms, CSE 374 Programming Tools, CSE 415 Intro to AI, CSE 417 Algorithms \& Complexity, EE 371 Digital Circuits \& Systems, EE/CSE 469 Computer Architecture, EE/CSE 474 Embedded Systems, EE/CSE 475 Embedded Capstone
+\end{itemize}
+\entry{Clover Park Technical College}{Fall 2019}{Associate of Science in Mechatronics Engineering}{Lakewood, WA}
+\end{entries}
+
+\section{Publications}
+\begin{entries}
+\item \textbf{Crouch, N.} (2026). ``\,`I'm Trying It Now, Can You Hear Me?' A Systematic Literature Review of Extra-Oral Sensing and Silent Speech Interfaces to Empower Individuals With Disabilities.'' \textit{Zenodo}. Preprint. \contact{https://doi.org/10.5281/zenodo.25624172}{doi.org/10.5281/zenodo.25624172}
+\end{entries}
+
+\section{Research Experience}
+\begin{entries}
+\entry{Ubiquitous Computing Lab, University of Washington}{Mar. 2023 -- Dec. 2023}{Research Assistant $\cdot$ Faculty Advisor: Shwetak N. Patel}{Seattle, WA}
+\begin{itemize}
+  \item \textbf{Accessible Eye Dropper:} assessed how current eye-dropper aids address the reduced finger strength and dexterity caused by compounding musculoskeletal disorders, and designed improvements.
+  \begin{itemize}
+    \item Rapidly prototyped devices in OnShape CAD, and researched mechanical actuation and related assistive-technology literature to inform new prototypes.
+    \item Finalized a mechanical actuation design that lowers the pressure needed to administer a drop of medication; dexterity problems caused by muscle spasms remain future work.
+  \end{itemize}
+  \item \textbf{Mobility Device Augmentation:} studied the augmentation techniques users apply to their mobility devices, with the goal of using digital fabrication to make those techniques easier to adopt.
+  \begin{itemize}
+    \item Gathered user techniques from online communities via advanced search, surveyed related medical technologies, and prepared the \textbf{IRB protocol}, study protocol, and questionnaire.
+    \item Launched a user study on how satisfied users are with current augmentation techniques and how they approach augmenting their devices.
+  \end{itemize}
+\end{itemize}
+\end{entries}
+
+\section{Professional Experience}
+\begin{entries}
+\entry{DigitalOcean}{Mar. 2026 -- Present}{SWE II, Advanced Databases (PostgreSQL) $\leftarrow$ promoted from SWE I, Managed Databases}{Seattle, WA}
+\begin{itemize}
+  \item \textbf{Promoted to SWE II} within 9 months and moved to the Advanced Databases \textbf{PostgreSQL} specialty team, building production backend services in \textbf{Go} and SQL.
+  \item Led development of \textbf{AI-powered tooling} that helps customers optimize PostgreSQL queries, improve workload performance, and right-size resource utilization across production clusters.
+  \item Designed and shipped an \textbf{agentic query-optimization system} that analyzes suboptimal queries and generates automated optimization recommendations, gated by configurable performance thresholds.
+  \item Built a support-facing \textbf{MCP server} whose tools let support engineers triage low-complexity defects and automate customer-escalation analysis, plus a local MCP server that accelerated developer testing.
+\end{itemize}
+\entry{Amazon}{Nov. 2024 -- Nov. 2025}{Software Development Engineer, Core Recommendations $\cdot$ Customer360 / Personalization}{Seattle, WA}
+\begin{itemize}
+  \item Experimented with and launched a \textbf{generative AI}-based suppression-day dataset that improved repurchase recommendations across Amazon.com storefronts, \textbf{driving +\$128M in yearly profit}.
+  \item Built and productionized \textbf{end-to-end ML pipelines} for the system: large-scale data processing on \textbf{Apache Spark (EMR)}, feature engineering, \textbf{LLM-driven dataset generation}, \textbf{model evaluation} through hands-on manual review of recommendation quality, A/B experimentation, and production deployment.
+  \item Partnered with the Amazon Haul Personalization team to launch a cart-based \textbf{personalized recommendation platform}, and integrated a \textbf{real-time customer-impression data source} into core recommendation logic.
+  \item Launched a new cart recommendation experience that improved candidate-source retrieval by fixing a race condition and using precomputed sources where possible.
+  \item Partnered with the Amazon Deals team on personalized recommendations for deal seekers; refactored a core component's error handling to eliminate \textbf{1.5M+ daily worldwide exceptions}.
+\end{itemize}
+\entry{Husky Coding Project}{Sep. 2022 -- Oct. 2023}{Lead Engineer and Team Manager, Java Game Engine Team (Configurable Pacman)}{Seattle, WA}
+\begin{itemize}
+  \item \textbf{Led a team of 8 engineers} using Java and JavaFX to build a configurable version of Pacman that lets users create personalized versions of the game.
+  \item Developed core game logic, including \textbf{adversarial-AI ghost pathfinding}, map boundaries, player controls, game state, and JavaFX GUI components; ran stand-ups and progress reports, researched Java frameworks, and \textbf{mentored teammates} through pair programming and 1:1 code reviews.
+\end{itemize}
+\entry{UW S.E.A.L. Lab}{Nov. 2022 -- Mar. 2023}{Front End Software Engineer}{Seattle, WA}
+\begin{itemize}
+  \item On a team of 3, built the website for an in-lab technical writing application used by \textbf{125+ lab personnel}.
+  \item Designed the home and search pages in Figma, implemented them and the document search engine in JavaScript and React, and presented 13 progress reports to lab personnel, including the lab director.
+\end{itemize}
+\entry{Self-Employed}{Aug. 2022 -- Dec. 2023}{SAT Math Tutor}{Seattle, WA}
+\begin{itemize}
+  \item Tutored a student in algebra, geometry, and trigonometry fundamentals for 8 hours each month.
+\end{itemize}
+\end{entries}
+
+\section{Selected Projects}
+\begin{entries}
+\entry{Fall Assessment and Safety Tracking (F.A.S.T.)}{Sep. 2022 -- Dec. 2023}{Capstone Project, University of Washington}{}
+\begin{itemize}
+  \item \textbf{Led a team of 4} building a privacy-conscious wearable that detects falls to protect elderly people and keep their families informed.
+  \item Streamed sensor data to an Android phone over USB-C serial and Bluetooth, and plotted fall data in 3D with Python and Matplotlib to set detection thresholds.
+  \item Built a Java web server that hosts a \textbf{TensorFlow} model via the TensorFlow Java API and sends a Twilio text alert to a stored phone number when a fall is detected.
+\end{itemize}
+\entry{Quizlet-Style Flash Card Back End}{Mar. 2024}{Personal Project $\cdot$ Java, Spring Boot, AWS, Docker, Cassandra}{}
+\begin{itemize}
+  \item Built a RESTful back-end microservice whose endpoints let users create, import (from Quizlet), replace, extend, and delete flash-card decks.
+\end{itemize}
+\entry{Cinema Back End REST Service}{Jan. 2024}{Personal Project $\cdot$ Java, Spring Boot}{}
+\begin{itemize}
+  \item Built a REST service with Spring Boot MVC models and controllers that lets users view, purchase, and return seats, and lets admins view revenue and statistics.
+\end{itemize}
+\entry{File Search Engine Web Server}{Aug. 2023}{CSE 333 Final Project $\cdot$ C/C++}{}
+\begin{itemize}
+  \item Built a web server that indexes files and ranks search results with a custom ranking algorithm, returning ranked HTML results; applied socket programming and safe concurrent data handling.
+\end{itemize}
+\entry{Campus Maps Web Application}{Aug. 2023}{CSE 331 Final Project $\cdot$ Java, TypeScript, React}{}
+\begin{itemize}
+  \item Built a UW campus map and navigation service: a Spark Java back end constructs routes between user-chosen locations, and a Node-hosted React and TypeScript front end displays them.
+\end{itemize}
+\entry{Arduino Madlib Generator}{Jun. 2023}{CSE 474 Final Project $\cdot$ Arduino, C/C++, Python, FreeRTOS, ChatGPT API}{}
+\begin{itemize}
+  \item Built an embedded system where users pick five adverbs through hardware inputs (I2C/SPI); the words are sent over PySerial to a laptop, turned into a Madlib by the \textbf{ChatGPT API}, and sent back to display on an LCD.
+\end{itemize}
+\end{entries}
+
+\section{Technical Skills}
+\begin{entries}
+\item
+\textbf{AI \& Machine Learning}: LLM agents, agentic workflows, MCP servers \& tools, recommender systems, personalization, feature engineering, model evaluation, A/B experimentation\\
+\textbf{AI Libraries}: PyTorch, TensorFlow, LangChain, LangGraph, LangFuse, Strands Agents SDK, ChatGPT API\\
+\textbf{Languages}: Python, Go, Java, SQL, C/C++, JavaScript/TypeScript, SystemVerilog, Bash, Rust\\
+\textbf{Data \& Infrastructure}: PostgreSQL, Cassandra, Apache Spark, AWS (EMR), Kubernetes, Docker, Linux, Windows, macOS, Android\\
+\textbf{Frameworks \& Tools}: Spring Boot, React, Node, Django, JavaFX, Git, Gradle, Maven, JUnit, GoogleTest, Postman, Claude / Claude Code, Cursor, Jupyter, Google Colab, Figma, OnShape\\
+\textbf{Hardware \& Protocols}: Arduino, FreeRTOS, I2C, SPI, UART, TCP/IP, HTTP; 3D and resin printing, welding, robotics, hydraulics, composites
+\end{entries}
+
+\end{document}

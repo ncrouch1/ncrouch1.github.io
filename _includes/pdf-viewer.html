@@ -1,0 +1,33 @@
+{% assign pdf = include.file | prepend: site.baseurl %}
+<p><a class="btn btn--info" href="{{ pdf }}">{{ include.label }}</a></p>
+<div id="pdf-viewer"></div>
+<script type="module">
+  const url = "{{ pdf }}";
+  const viewer = document.getElementById("pdf-viewer");
+
+  // Phones and tablets cannot scroll a PDF inside an iframe, so draw the pages there instead.
+  if (matchMedia("(pointer: coarse), (max-width: 768px)").matches) {
+    const cdn = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/";
+    const pdfjs = await import(cdn + "pdf.min.mjs");
+    pdfjs.GlobalWorkerOptions.workerSrc = cdn + "pdf.worker.min.mjs";
+    const doc = await pdfjs.getDocument(url).promise;
+    for (let number = 1; number <= doc.numPages; number++) {
+      const page = await doc.getPage(number);
+      const scale = viewer.clientWidth / page.getViewport({ scale: 1 }).width;
+      const viewport = page.getViewport({ scale: scale * devicePixelRatio });
+      const canvas = document.createElement("canvas");
+      canvas.width = viewport.width;
+      canvas.height = viewport.height;
+      canvas.style.width = "100%";
+      viewer.append(canvas);
+      await page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+    }
+  } else {
+    const frame = document.createElement("iframe");
+    frame.src = url;
+    frame.width = "100%";
+    frame.height = 1000;
+    frame.title = "{{ include.label }}";
+    viewer.append(frame);
+  }
+</script>
