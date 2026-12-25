@@ -5,7 +5,6 @@
   const url = "{{ pdf }}";
   const viewer = document.getElementById("pdf-viewer");
 
-  // Phones and tablets cannot scroll a PDF inside an iframe, so draw the pages there instead.
   if (matchMedia("(pointer: coarse), (max-width: 768px)").matches) {
     const cdn = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/";
     const pdfjs = await import(cdn + "pdf.min.mjs");
