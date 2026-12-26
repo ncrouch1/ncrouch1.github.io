@@ -1,4 +1,5 @@
 ---
+description: "Noah Crouch's CV: research in assistive technology and silent speech interfaces, software engineering at DigitalOcean and Amazon, and education."
 layout: archive
 title: "CV"
 permalink: /cv/

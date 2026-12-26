@@ -1,4 +1,5 @@
 ---
+description: "Publications by Noah Crouch, including a systematic review of extra-oral sensing and silent speech interfaces for people with disabilities."
 layout: archive
 title: "Publications"
 permalink: /publications/

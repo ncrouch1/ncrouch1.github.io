@@ -14,6 +14,8 @@ Hi, my name is Noah Crouch. I received my Bachelors of Science in Electrical And
 
 I'm still very interested in pursuing a PhD in Computer Science or Electrical and Computer Engineering (ECE) after I finish up my Masters degree. If admitted I plan on researching embedded sensing devices/systems to empower persons with disabilities, in particular musculoskeletal disorders. If you are recruiting PhD students, or know someone who is recruiting PhD students in this space, please send me an email or LinkedIn message! In the meantime you can find out more about me, my projects, and my paper(s) on this website.
 
+Start with my [preprint on silent speech interfaces](/publication/2026-12-25-extra-oral-silent-speech-review), my [publications page](/publications/), or my [configurable Pacman project](/portfolio/Pacman/).
+
 ## News
 
 - **December 25, 2026:** [I released the preprint of my first paper](/posts/2026/12/25/silent-speech-preprint)

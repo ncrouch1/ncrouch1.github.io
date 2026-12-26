@@ -1,4 +1,5 @@
 ---
+description: "Noah Crouch's resume: software engineer in applied AI, machine learning and backend systems, with experience at DigitalOcean and Amazon."
 layout: archive
 title: "Resume"
 permalink: /resume/
