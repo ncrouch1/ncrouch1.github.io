@@ -16,6 +16,8 @@ I'm still very interested in pursuing a PhD in Computer Science or Electrical an
 
 Start with my [preprint on silent speech interfaces](/publication/2026-12-25-extra-oral-silent-speech-review), my [publications page](/publications/), or my [configurable Pacman project](/portfolio/Pacman/).
 
+I also build [Quizzle](https://quizzle.tech), a free flashcard maker with study games. You can read more about it on my [portfolio page](/portfolio/Quizzle/).
+
 ## News
 
 - **December 25, 2026:** [I released the preprint of my first paper](/posts/2026/12/25/silent-speech-preprint)
