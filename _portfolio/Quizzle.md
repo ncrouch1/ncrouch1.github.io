@@ -1,9 +1,11 @@
 ---
 title: "Quizzle: Flashcards with Study Games"
 date: 2024-04-30
-excerpt: "A free flashcard maker that turns your own cards into word search, Wordle, crossword and Crossclimb puzzles."
+excerpt: "A free flashcard maker that turns your own cards into word search, Wordle, crossword and Crossclimb puzzles.<br/><img src='/images/Quizzle.svg' alt='Quizzle logo'>"
 collection: portfolio
 ---
+
+![Quizzle logo](/images/Quizzle.svg)
 
 [Quizzle](https://quizzle.tech) is a free flashcard maker with study games. You make a deck, study it, and play word search, Wordle, crossword and Crossclimb puzzles built from your own cards.
 
