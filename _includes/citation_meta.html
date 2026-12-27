@@ -1,0 +1,10 @@
+{% comment %} Google Scholar tags, shown only on publication pages. {% endcomment %}
+{% if page.collection == 'publications' and page.citation_authors %}
+  <meta name="citation_title" content="{{ page.title | strip_html | strip_newlines | escape_once }}">
+  {% for author in page.citation_authors %}
+  <meta name="citation_author" content="{{ author | escape_once }}">
+  {% endfor %}
+  <meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
+  {% if page.doi %}<meta name="citation_doi" content="{{ page.doi }}">{% endif %}
+  {% if page.pdfurl %}<meta name="citation_pdf_url" content="{{ site.url }}{{ page.pdfurl }}">{% endif %}
+{% endif %}
