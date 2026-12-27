@@ -9,7 +9,7 @@ tags:
   - Project Beginnings 
 ---
 
-Introducing my latest project, Quizzle. A platform similar to Quizlet in structure using flash card decks to aid users in memorizing key terms but with games!
+Introducing my latest project, [Quizzle](https://quizzle.tech). A platform similar to Quizlet in structure using flash card decks to aid users in memorizing key terms but with games!
 
 Motivation
 =====
