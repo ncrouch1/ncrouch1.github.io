@@ -18,7 +18,7 @@ That matters for people who have lost their voice or struggle to speak, for exam
 
 ## What I looked at
 
-I reviewed 756 reports published from 2019 onward against six questions: how accurate the sensing methods are, what they do for accessibility, how the signals are decoded, how usable the hardware is, how well the systems cope with noise and movement, and how they compare with devices that go inside the mouth.
+I reviewed 754 reports published from 2019 onward against six questions: how accurate the sensing methods are, what they do for accessibility, how the signals are decoded, how usable the hardware is, how well the systems cope with noise and movement, and how they compare with devices that go inside the mouth.
 
 ## What I found
 
