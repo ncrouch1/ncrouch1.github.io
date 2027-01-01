@@ -8,7 +8,7 @@ tags:
   - silent-speech
 ---
 
-My first preprint is up: ["I'm Trying It Now, Can You Hear Me?" A Systematic Literature Review of Extra-Oral Sensing and Silent Speech Interfaces to Empower Individuals With Disabilities](https://doi.org/10.5281/zenodo.25624172). I intend to submit it to UIST next year. Davin Win Kyi, a master's student at the University of Washington, has reviewed it, but it has not been submitted or gone through formal review yet.
+My first preprint is up: ["I'm Trying It Now, Can You Hear Me?" A Systematic Literature Review of Extra-Oral Sensing and Silent Speech Interfaces to Empower Individuals With Disabilities](https://doi.org/10.5281/zenodo.25624171). I plan to submit it to a conference in 2027. Davin Win Kyi, a master's student at the University of Washington, has reviewed it, but it has not been submitted or gone through formal review yet.
 
 ## What is a silent speech interface?
 
@@ -22,12 +22,12 @@ I reviewed 756 reports published from 2019 onward against six questions: how acc
 
 ## What I found
 
-- **Small vocabularies work well for the person the system trained on.** Several kinds of sensor reached 85-99% accuracy.
-- **That accuracy often doesn't carry over.** On new users it often fell to 26-62%. New sessions, open vocabularies and live use were also much harder.
-- **Patients are mostly missing.** The studies that include people with speech impairments are few, small, short and limited to fixed vocabularies.
-- **Movement is a bigger problem than noise.** Background noise barely affects systems that don't rely on sound, while walking or turning your head can.
+- **Small vocabularies work well for the person the system trained on.** Several kinds of sensor reached 81-99% accuracy.
+- **That accuracy often doesn't carry over.** On new users it often fell to between 26% and 82%. New sessions, open vocabularies and live use were also much harder.
+- **Patients are mostly missing.** The studies that include people with speech impairments are few, small and short, and nearly all used small vocabularies.
+- **Movement may be a bigger problem than noise.** One in-ear system lost more accuracy when people walked or moved their heads than it did in noisy places, while another coped with both. Those were the only two speech systems tested under both conditions.
 - **Wearability is mostly inferred.** What we know about comfort, battery life and skin safety comes largely from other wearables, not from speech devices.
-- **Nobody has compared inside and outside the mouth head to head for silent speech.** The case for extra-oral devices rests on safety, hygiene and ease of use, not proven performance.
+- **Nobody has compared inside and outside the mouth head to head for silent speech.** The case for extra-oral devices rests on safety and hygiene, not proven performance.
 
 The certainty of the evidence was very low for 27 of the 30 sub-questions and low for the other three. That doesn't mean the findings are wrong. It means bigger studies with patients and stricter testing could change them.
 
