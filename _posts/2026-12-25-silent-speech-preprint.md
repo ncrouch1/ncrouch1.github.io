@@ -18,14 +18,14 @@ That matters for people who have lost their voice or struggle to speak, for exam
 
 ## What I looked at
 
-I reviewed 754 reports published from 2019 onward against six questions: how accurate the sensing methods are, what they do for accessibility, how the signals are decoded, how usable the hardware is, how well the systems cope with noise and movement, and how they compare with devices that go inside the mouth.
+I reviewed 757 reports published from 2019 onward against six questions: how accurate the sensing methods are, what they do for accessibility, how the signals are decoded, how usable the hardware is, how well the systems cope with noise and movement, and how they compare with devices that go inside the mouth.
 
 ## What I found
 
 - **Small vocabularies work well for the person the system trained on.** Several kinds of sensor reached 81-99% accuracy.
-- **That accuracy often doesn't carry over.** On new users it often fell to between 26% and 82%. New sessions, open vocabularies and live use were also much harder.
+- **That accuracy often doesn't carry over.** On new users it often fell sharply, in some cases below 30%, though one in-ear system stayed above 80%. New sessions, open vocabularies and live use were also much harder.
 - **Patients are mostly missing.** The studies that include people with speech impairments are few, small and short, and nearly all used small vocabularies.
-- **Movement may be a bigger problem than noise.** One in-ear system lost more accuracy when people walked or moved their heads than it did in noisy places, while another coped with both. Those were the only two speech systems tested under both conditions.
+- **Movement may be a bigger problem than noise.** I found six speech systems tested under both conditions. Three lost more accuracy when people walked or moved their heads than they did in noisy places, and three coped well with both.
 - **Wearability is mostly inferred.** What we know about comfort, battery life and skin safety comes largely from other wearables, not from speech devices.
 - **Nobody has compared inside and outside the mouth head to head for silent speech.** The case for extra-oral devices rests on safety and hygiene, not proven performance.
 
@@ -37,7 +37,7 @@ I think the field needs better testing more than it needs new sensors or bigger 
 
 ## How it was made
 
-I'm the only human author, and I used a large language model (Claude Opus 5.5) to screen papers, rate evidence, appraise study quality and draft parts of the manuscript, under written protocols. I checked samples of that work and take responsibility for the content. The paper lays out the details and limitations.
+I'm the only human author, and I used a large language model (Claude Opus 5.5) to screen papers, rate evidence, appraise study quality and draft parts of the manuscript, under written protocols. Other Claude models helped revise it and check it against its sources. I checked samples of that work and take responsibility for the content. The paper lays out the details and limitations.
 
 The [publication page](/publication/2026-12-25-extra-oral-silent-speech-review) has the citation, the preprint and the supplementary data.
 
